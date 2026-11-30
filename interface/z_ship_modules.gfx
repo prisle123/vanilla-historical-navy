@@ -1,6 +1,10 @@
 spriteTypes = {	
 	# slot
 	spriteType = {
+		name = "GFX_EMSI_fixed_ship_role_slot"
+		texturefile = "gfx/interface/equipmentdesigner/naval/module_slots/icons/role.dds"
+	}
+	spriteType = {
 		name = "GFX_EMSI_fixed_ship_airplane_launcher_slot"
 		texturefile = "gfx/interface/equipmentdesigner/naval/module_slots/icons/deck_space.dds"
 	}
@@ -225,6 +229,22 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_SMI_ship_propulsion_range"
 		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_heavy_boiler.png"
+	}
+	spriteType = {
+		name = "GFX_SMI_dd_role"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_hull_light_role_dd.png"
+	}
+	spriteType = {
+		name = "GFX_SMI_dd_role_missile"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_hull_light_role_ddg.png"
+	}
+	spriteType = {
+		name = "GFX_SMI_c_role"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_hull_cruiser_role_c.png"
+	}
+	spriteType = {
+		name = "GFX_SMI_c_role_missile"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_hull_cruiser_role_cg.png"
 	}
 	
 	# topview images
@@ -1718,5 +1738,9 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_SMI_ship_heavy_battery_small_2_quad"
 		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/quad_heavy_battery3_upgrade.png"
+	}
+	spriteType = {
+		name = "GFX_SMI_ship_secondaries_1_big"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_secondaries_big.png"
 	}
 }

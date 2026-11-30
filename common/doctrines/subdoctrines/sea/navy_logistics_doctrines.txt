@@ -1,10 +1,10 @@
-coverted_oceanic_replenishment = {
+covert_oceanic_replenishment = {
     track = naval_logistics
-    name = SUBDOCTRINE_LOGISTICS_COVERTED_OCEANIC_REPLENISHMENT
-    description = SUBDOCTRINE_LOGISTICS_COVERTED_OCEANIC_REPLENISHMENT_DESC
-    icon = GFX_doctrine_coverted_oceanic_replenishment_medium
+    name = SUBDOCTRINE_LOGISTICS_COVERT_OCEANIC_REPLENISHMENT
+    description = SUBDOCTRINE_LOGISTICS_COVERT_OCEANIC_REPLENISHMENT_DESC
+    icon = GFX_doctrine_covert_oceanic_replenishment_medium
 
-    xp_cost = 60
+    xp_cost = 75
     xp_type = navy
 
     available = {
@@ -152,7 +152,7 @@ industrialized_naval_logistics = {
 				}
 			}
 		}
-		damage_control_protocals = {
+		damage_control_protocols = {
 			modifier = {
 				critical_receive_chance = -0.1
 				naval_critical_effect_factor = -0.05
@@ -244,7 +244,7 @@ trade_supply_network = {
 				}
 			}
 		}
-		logisitics_opertional_research = {
+		logisitics_operational_research = {
 			carrier = {
 				supply_consumption = -0.03
 			}
@@ -264,7 +264,7 @@ trade_supply_network = {
 				navy_fuel_consumption_factor = -0.1
 			}
 		}
-		damage_control_protocals = {
+		damage_control_protocols = {
 			modifier = {
 				critical_receive_chance = -0.1
 				naval_critical_effect_factor = -0.05
@@ -399,7 +399,7 @@ defensive_combat_support = {
     description = SUBDOCTRINE_LOGISTICS_DEFENSIVE_COMBAT_SUPPORT_DESC
     icon = GFX_doctrine_defensive_combat_support_medium
 
-    xp_cost = 60
+    xp_cost = 50
     xp_type = navy
 
     available = {
@@ -410,6 +410,9 @@ defensive_combat_support = {
         }
         has_tech = naval_combat_support
     }
+	mastery = {
+		multiplier = 3
+	}
 
     ai_will_do = { 
         base = 1
