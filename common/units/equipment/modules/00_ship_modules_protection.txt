@@ -1207,6 +1207,7 @@ equipment_modules = {
 		multiply_stats = {
 			build_cost_ic = 0.05
 			max_strength = 0.1
+			sub_visibility = -0.025
 		}
 		can_convert_from = {
 			module_category = pressure_hull
@@ -1220,7 +1221,7 @@ equipment_modules = {
 		multiply_stats = {
 			build_cost_ic = 0.075
 			max_strength = 0.2
-			sub_visibility = -0.025
+			sub_visibility = -0.05
 		}
 
 		can_convert_from = {
@@ -1235,7 +1236,7 @@ equipment_modules = {
 		multiply_stats = {
 			build_cost_ic = 0.1
 			max_strength = 0.3
-			sub_visibility = -0.05
+			sub_visibility = -0.075
 		}
 		can_convert_from = {
 			module_category = pressure_hull
@@ -1249,7 +1250,7 @@ equipment_modules = {
 		multiply_stats = {
 			build_cost_ic = 0.125
 			max_strength = 0.4
-			sub_visibility = -0.075
+			sub_visibility = -0.1
 		}
 		can_convert_from = {
 			module_category = pressure_hull
@@ -1263,7 +1264,7 @@ equipment_modules = {
 		multiply_stats = {
 			build_cost_ic = 0.15
 			max_strength = 0.5
-			sub_visibility = -0.1
+			sub_visibility = -0.125
 			naval_speed = 0.1
 		}
 		can_convert_from = {

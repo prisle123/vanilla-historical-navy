@@ -3822,6 +3822,9 @@ technologies = {
 		on_research_complete = {
 			custom_effect_tooltip = cv_tech_9_tt
 		}
+		dependencies = {
+			iw_small_airframe
+		}
 		enable_equipment_modules = {
 			ship_deck_space_open
 			ship_deck_space_small
@@ -4203,6 +4206,9 @@ technologies = {
 		on_research_complete = {
 			custom_effect_tooltip = cv_tech_2_tt
 		}
+		dependencies = {
+			basic_small_airframe = 1
+		}
 		research_cost = 0.35
 		start_year = 1925
 
@@ -4235,7 +4241,10 @@ technologies = {
 		on_research_complete = {
 			custom_effect_tooltip = cv_tech_2_tt
 		}
-		research_cost = 0.7
+		dependencies = {
+			basic_small_airframe = 1
+		}
+		research_cost = 0.6
 		start_year = 1925
 
 		sortie_efficiency = 0.05
@@ -4266,7 +4275,7 @@ technologies = {
 	}
 
 	carrier_radio_range = {
-		research_cost = 0.65
+		research_cost = 0.5
 		start_year = 1934
 
 		xp_research_type = navy
@@ -4283,6 +4292,7 @@ technologies = {
 		}
 
 		dependencies = {
+			iw_small_airframe = 1
 			radio = 1
 		}
 
@@ -4362,6 +4372,9 @@ technologies = {
 	dive_bomber_study = {
 		on_research_complete = {
 			custom_effect_tooltip = cv_tech_1_tt
+		}
+		dependencies = {
+			armor_piercing_bombs = 1
 		}
 		research_cost = 1.5
 		start_year = 1939
@@ -4546,6 +4559,9 @@ technologies = {
 		on_research_complete = {
 			custom_effect_tooltip = cv_tech_7_tt
 		}
+		dependencies = {
+			improved_small_airframe = 1
+		}
 		research_cost = 1
 		start_year = 1942
 
@@ -4554,7 +4570,9 @@ technologies = {
 		xp_research_bonus = 1.25
 
 		carrier_capacity_penalty_reduction = -0.1
-		sortie_efficiency = 0.1
+		sortie_efficiency = 0.05
+		module_ship_deck_space_design_cost_factor = -0.5
+		module_ship_deck_space_reinforced_design_cost_factor = -0.5
 
 		folder = {
 			name = mtgnavalfolder
@@ -4591,6 +4609,9 @@ technologies = {
 				specialization = specialization_air
 				value = 1
 			}
+		}
+		dependencies = {
+			advanced_small_airframe = 1
 		}
 		research_cost = 1
 		start_year = 1944
@@ -4672,9 +4693,13 @@ technologies = {
 		research_cost = 0.75
 		start_year = 1944
 
+		dependencies = {
+			advanced_small_airframe = 1
+		}
 		enable_equipment_modules = {
 			angled_deck
 		}
+		sortie_efficiency = 0.1
 
 		folder = {
 			name = mtgnavalfolder
@@ -4796,7 +4821,7 @@ technologies = {
 
 		air_carrier_night_penalty_reduction_factor = 0.1
 		carrier_night_traffic = 0.1
-		air_weather_penalty = -0.05
+		sortie_efficiency = 0.05
 
 		folder = {
 			name = mtgnavalfolder

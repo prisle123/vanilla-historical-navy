@@ -123,7 +123,8 @@ leader_traits = {
 		cost = 500
 		modifier = {
 			navy_carrier_air_targetting_factor = 0.1 # Airplanes from carriers has better naval targetting
-			sortie_efficiency = 0.1
+			sortie_efficiency = 0
+			carrier_capacity_penalty_reduction = -0.1
 		}
 		
 		ai_will_do = {
@@ -284,7 +285,7 @@ leader_traits = {
 	flight_deck_manager = { 
 		type = navy
 		modifier = {
-			 sortie_efficiency = 0.1
+			sortie_efficiency = 0.1
 		}
 		
 		slot = high_command
