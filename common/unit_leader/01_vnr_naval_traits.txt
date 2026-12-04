@@ -34,9 +34,9 @@ leader_traits = {
 		custom_gain_xp_trigger_tooltip = SEAWOLF_TRIGGER_TT
 		
 		slot = high_command
-		specialist_advisor_trait = vnr_navy_anti_submarine_1
-		expert_advisor_trait = vnr_navy_anti_submarine_2
-		genius_advisor_trait = vnr_navy_anti_submarine_3
+		specialist_advisor_trait = navy_anti_submarine_1
+		expert_advisor_trait = navy_anti_submarine_2
+		genius_advisor_trait = navy_anti_submarine_3
 		
 		ai_will_do = {
 			factor = 1
@@ -77,9 +77,9 @@ leader_traits = {
 		}
 		
 		slot = high_command
-		specialist_advisor_trait = vnr_navy_screen_1
-		expert_advisor_trait = vnr_navy_screen_2
-		genius_advisor_trait = vnr_navy_screen_3
+		specialist_advisor_trait = navy_screen_1
+		expert_advisor_trait = navy_screen_2
+		genius_advisor_trait = navy_screen_3
 		
 		ai_will_do = {
 			factor = 1
@@ -101,9 +101,9 @@ leader_traits = {
 		custom_gain_xp_trigger_tooltip = SUPERIOR_TACTICIAN_TRIGGER_TT
 		
 		slot = navy_chief
-		specialist_advisor_trait = vnr_navy_chief_maneuver_1
-		expert_advisor_trait = vnr_navy_chief_maneuver_2
-		genius_advisor_trait = vnr_navy_chief_maneuver_3
+		specialist_advisor_trait = navy_chief_maneuver_1
+		expert_advisor_trait = navy_chief_maneuver_2
+		genius_advisor_trait = navy_chief_maneuver_3
 		
 		ai_will_do = {
 			factor = 1
@@ -183,9 +183,9 @@ leader_traits = {
 		}
 		
 		slot = navy_chief
-		specialist_advisor_trait = vnr_navy_chief_commerce_raiding_1
-		expert_advisor_trait = vnr_navy_chief_commerce_raiding_2
-		genius_advisor_trait = vnr_navy_chief_commerce_raiding_3
+		specialist_advisor_trait = navy_chief_commerce_raiding_1
+		expert_advisor_trait = navy_chief_commerce_raiding_2
+		genius_advisor_trait = navy_chief_commerce_raiding_3
 		
 		trait_type = assignable_trait
 		any_parent = {
@@ -289,9 +289,9 @@ leader_traits = {
 		}
 		
 		slot = high_command
-		specialist_advisor_trait = vnr_navy_carrier_1
-		expert_advisor_trait = vnr_navy_carrier_2
-		genius_advisor_trait = vnr_navy_carrier_3
+		specialist_advisor_trait = navy_carrier_1
+		expert_advisor_trait = navy_carrier_2
+		genius_advisor_trait = navy_carrier_3
 		
 		ai_will_do = {
 			factor = 5
@@ -329,9 +329,9 @@ leader_traits = {
 		}
 				
 		slot = high_command
-		specialist_advisor_trait = vnr_navy_capital_ship_1
-		expert_advisor_trait = vnr_navy_capital_ship_2
-		genius_advisor_trait = vnr_navy_capital_ship_3
+		specialist_advisor_trait = navy_capital_ship_1
+		expert_advisor_trait = navy_capital_ship_2
+		genius_advisor_trait = navy_capital_ship_3
 		
 		ai_will_do = {
 			factor = 1
@@ -351,9 +351,9 @@ leader_traits = {
 		}
 		
 		slot = navy_chief
-		specialist_advisor_trait = vnr_navy_chief_reform_1
-		expert_advisor_trait = vnr_navy_chief_reform_2
-		genius_advisor_trait = vnr_navy_chief_reform_3
+		specialist_advisor_trait = navy_chief_reform_1
+		expert_advisor_trait = navy_chief_reform_2
+		genius_advisor_trait = navy_chief_reform_3
 		
 		ai_will_do = {
 			factor = 1
@@ -393,9 +393,9 @@ leader_traits = {
 		}
 		
 		slot = high_command
-		specialist_advisor_trait = vnr_navy_submarine_1
-		expert_advisor_trait = vnr_navy_submarine_2
-		genius_advisor_trait = vnr_navy_submarine_3
+		specialist_advisor_trait = navy_submarine_1
+		expert_advisor_trait = navy_submarine_2
+		genius_advisor_trait = navy_submarine_3
 		
 		ai_will_do = {
 			factor = 1
@@ -455,9 +455,9 @@ leader_traits = {
 		any_parent = { cruiser_captain destroyer_leader }
 		
 		slot = high_command
-		specialist_advisor_trait = vnr_navy_naval_air_defense_1
-		expert_advisor_trait = vnr_navy_naval_air_defense_2
-		genius_advisor_trait = vnr_navy_naval_air_defense_3
+		specialist_advisor_trait = navy_naval_air_defense_1
+		expert_advisor_trait = navy_naval_air_defense_2
+		genius_advisor_trait = navy_naval_air_defense_3
 		
 		ai_will_do = {
 			factor = 1
@@ -493,9 +493,9 @@ leader_traits = {
 		}
 		
 		slot = navy_chief
-		specialist_advisor_trait = vnr_navy_chief_decisive_battle_1
-		expert_advisor_trait = vnr_navy_chief_decisive_battle_2
-		genius_advisor_trait = vnr_navy_chief_decisive_battle_3
+		specialist_advisor_trait = navy_chief_decisive_battle_1
+		expert_advisor_trait = navy_chief_decisive_battle_2
+		genius_advisor_trait = navy_chief_decisive_battle_3
 		
 		ai_will_do = {
 			factor = 2
