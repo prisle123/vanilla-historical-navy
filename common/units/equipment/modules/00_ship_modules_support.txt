@@ -37,7 +37,7 @@ equipment_modules = {
 		add_stats = {
 			lg_attack = 0.3
 			anti_air_attack = 3
-			build_cost_ic = 110
+			build_cost_ic = 120
 		}
 		
 		multiply_stats = {
@@ -64,7 +64,7 @@ equipment_modules = {
 		add_stats = {
 			lg_attack = 0.4
 			anti_air_attack = 4
-			build_cost_ic = 140
+			build_cost_ic = 160
 		}
 		
 		multiply_stats = {
@@ -92,7 +92,7 @@ equipment_modules = {
 		add_stats = {
 			lg_attack = 0.5
 			anti_air_attack = 5
-			build_cost_ic = 170
+			build_cost_ic = 200
 		}
 		
 		multiply_stats = {
@@ -134,10 +134,10 @@ equipment_modules = {
 		gui_category = ship_missile
 
 		add_stats = {
-			build_cost_ic = 500
+			build_cost_ic = 450
 			hg_attack = 3
 			lg_attack = 3
-			anti_air_attack = 6
+			anti_air_attack = 8
 			reliability = -0.025
 			max_strength = 3
 		}
@@ -158,10 +158,10 @@ equipment_modules = {
 		parent = ship_missile_aa_1
 
 		add_stats = {
-			build_cost_ic = 750
+			build_cost_ic = 620
 			hg_attack = 5
 			lg_attack = 5
-			anti_air_attack = 8
+			anti_air_attack = 10
 			reliability = -0.05
 			max_strength = 5
 		}
@@ -182,10 +182,10 @@ equipment_modules = {
 		gfx = ship_missile_aa_1
 
 		add_stats = {
-			build_cost_ic = 500
+			build_cost_ic = 450
 			hg_attack = 3
 			lg_attack = 3
-			anti_air_attack = 6
+			anti_air_attack = 8
 			reliability = -0.025
 			max_strength = 3
 		}
@@ -204,10 +204,10 @@ equipment_modules = {
 		parent = ship_carrier_missile_aa_1
 
 		add_stats = {
-			build_cost_ic = 750
+			build_cost_ic = 620
 			hg_attack = 5
 			lg_attack = 5
-			anti_air_attack = 8
+			anti_air_attack = 10
 			reliability = -0.05
 			max_strength = 5
 		}
@@ -230,7 +230,7 @@ equipment_modules = {
 		add_stats = {
 			lg_attack = 0.3
 			anti_air_attack = 3
-			build_cost_ic = 120
+			build_cost_ic = 150
 		}
 		
 		multiply_stats = {
@@ -254,7 +254,7 @@ equipment_modules = {
 		add_stats = {
 			lg_attack = 0.4
 			anti_air_attack = 4
-			build_cost_ic = 180
+			build_cost_ic = 200
 		}
 		
 		multiply_stats = {
@@ -281,7 +281,7 @@ equipment_modules = {
 		add_stats = {
 			lg_attack = 0.5
 			anti_air_attack = 4.5
-			build_cost_ic = 230
+			build_cost_ic = 225
 		}
 		
 		multiply_stats = {
@@ -309,7 +309,7 @@ equipment_modules = {
 		add_stats = {
 			lg_attack = 0.6
 			anti_air_attack = 5.5
-			build_cost_ic = 280
+			build_cost_ic = 275
 		}
 		
 		multiply_stats = {
