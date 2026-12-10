@@ -266,7 +266,7 @@ leader_traits = {
 	fighter_director = { 
 		type = navy
 		modifier = {
-			fighter_sortie_efficiency = 0.2
+			fighter_sortie_efficiency = 0.1
 		}
 				
 		ai_will_do = {
@@ -285,7 +285,7 @@ leader_traits = {
 	crisis_magician = { 
 		type = navy
 		modifier = {
-			naval_critical_effect_factor = -0.35
+			naval_critical_effect_factor = -0.25
             naval_morale_factor = 0.1
 		}
 				

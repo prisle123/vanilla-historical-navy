@@ -154,6 +154,9 @@ leader_traits = {
     navy_chief_maneuver_1 = {
 		sprite = 3
 		positioning = 0.05
+		naval_coordination = 0.05
+		new_fleet_in_being_mastery_gain_factor = 0.025
+		new_littoral_defense_mastery_gain_factor = 0.025
 		experience_gain_navy = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -171,6 +174,9 @@ leader_traits = {
 	navy_chief_maneuver_2 = {
 		sprite = 3
 		positioning = 0.075
+		naval_coordination = 0.075
+		new_fleet_in_being_mastery_gain_factor = 0.05
+		new_littoral_defense_mastery_gain_factor = 0.05
 		experience_gain_navy = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -188,6 +194,9 @@ leader_traits = {
 	navy_chief_maneuver_3 = {
 		sprite = 3
 		positioning = 0.1
+		naval_coordination = 0.1
+		new_fleet_in_being_mastery_gain_factor = 0.1
+		new_littoral_defense_mastery_gain_factor = 0.1
 		experience_gain_navy = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -205,6 +214,7 @@ leader_traits = {
     navy_chief_commerce_raiding_1 = {
 		sprite = 3
 		convoy_raiding_efficiency_factor = 0.1
+		new_convoy_raiding_mastery_gain_factor = 0.025
 		experience_gain_navy = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -222,6 +232,7 @@ leader_traits = {
 	navy_chief_commerce_raiding_2 = {
 		sprite = 3
 		convoy_raiding_efficiency_factor = 0.15
+		new_convoy_raiding_mastery_gain_factor = 0.05
 		experience_gain_navy = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -239,6 +250,7 @@ leader_traits = {
 	navy_chief_commerce_raiding_3 = {
 		sprite = 3
 		convoy_raiding_efficiency_factor = 0.2
+		new_convoy_raiding_mastery_gain_factor = 0.075
 		experience_gain_navy = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -255,7 +267,10 @@ leader_traits = {
 
     navy_carrier_1 = {
 		sprite = 3
-		carriers_track_mastery_gain_factor = 0.05
+		navy_carrier_air_attack_factor = 0.03
+		navy_carrier_air_targetting_factor = 0.03
+		navy_carrier_air_agility_factor = 0.04
+		carriers_track_mastery_gain_factor = 0.025
 		#experience_gain_navy = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -276,7 +291,10 @@ leader_traits = {
 
 	navy_carrier_2 = {
 		sprite = 3
-		carriers_track_mastery_gain_factor = 0.1
+		navy_carrier_air_attack_factor = 0.06
+		navy_carrier_air_targetting_factor = 0.07
+		navy_carrier_air_agility_factor = 0.08
+		carriers_track_mastery_gain_factor = 0.05
 		#experience_gain_navy = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -297,7 +315,10 @@ leader_traits = {
 
 	navy_carrier_3 = {
 		sprite = 3
-		carriers_track_mastery_gain_factor = 0.15
+		navy_carrier_air_attack_factor = 0.1
+		navy_carrier_air_targetting_factor = 0.12
+		navy_carrier_air_agility_factor = 0.15
+		carriers_track_mastery_gain_factor = 0.075
 		#experience_gain_navy = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -538,7 +559,8 @@ leader_traits = {
     navy_chief_decisive_battle_1 = {
 		sprite = 3
 		positioning = 0.05
-		naval_coordination = 0.05
+		naval_morale_factor = 0.05
+		new_fleet_in_being_mastery_gain_factor = 0.025
 		experience_gain_navy = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -556,7 +578,8 @@ leader_traits = {
 	navy_chief_decisive_battle_2 = {
 		sprite = 3
 		positioning = 0.075
-		naval_coordination = 0.075
+		naval_morale_factor = 0.075
+		new_fleet_in_being_mastery_gain_factor = 0.05
 		experience_gain_navy = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -574,7 +597,8 @@ leader_traits = {
 	navy_chief_decisive_battle_3 = {
 		sprite = 3
 		positioning = 0.1
-		naval_coordination = 0.1
+		naval_morale_factor = 0.1
+		new_fleet_in_being_mastery_gain_factor = 0.075
 		experience_gain_navy = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -666,6 +690,7 @@ leader_traits = {
 		navy_carrier_air_attack_factor = 0.03
 		navy_carrier_air_targetting_factor = 0.03
 		navy_carrier_air_agility_factor = 0.04
+		new_base_strike_mastery_gain_factor = 0.025
 		experience_gain_navy = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -685,6 +710,7 @@ leader_traits = {
 		navy_carrier_air_attack_factor = 0.06
 		navy_carrier_air_targetting_factor = 0.07
 		navy_carrier_air_agility_factor = 0.08
+		new_base_strike_mastery_gain_factor = 0.05
 		experience_gain_navy = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -704,6 +730,7 @@ leader_traits = {
 		navy_carrier_air_attack_factor = 0.1
 		navy_carrier_air_targetting_factor = 0.12
 		navy_carrier_air_agility_factor = 0.15
+		new_base_strike_mastery_gain_factor = 0.075
 		experience_gain_navy = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase

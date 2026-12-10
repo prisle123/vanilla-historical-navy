@@ -436,12 +436,12 @@ ENG_avoid_pacific = { # initial stage of the Pacific War, busy with European con
     ai_strategy = {
         type = naval_avoid_region
         id = 72
-        value = 50
+        value = 300
     }
     ai_strategy = {
         type = naval_avoid_region
         id = 73
-        value = 200
+        value = 300
     }
 	ai_strategy = {
 		type = naval_dominance
