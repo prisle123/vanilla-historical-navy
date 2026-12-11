@@ -1,0 +1,253 @@
+# Naval citations use ship modifiers only.
+@vnr_naval_medal_cost = 30
+
+unit_medals = {
+	# ENG
+	vnr_eng_distinguished_service_cross = {
+		available = {
+			original_tag = ENG
+		}
+		frame = 1
+		icon = "GFX_vnr_naval_medals_eng"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_detection = 0.10
+		}
+		officer_xp = 100
+	}
+
+	vnr_eng_distinguished_service_medal = {
+		available = {
+			original_tag = ENG
+		}
+		frame = 2
+		icon = "GFX_vnr_naval_medals_eng"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_morale_factor = 0.10
+		}
+		officer_xp = 100
+	}
+
+	vnr_eng_conspicuous_gallantry_medal = {
+		available = {
+			original_tag = ENG
+		}
+		frame = 3
+		icon = "GFX_vnr_naval_medals_eng"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_defense_factor = 0.05
+		}
+		officer_xp = 100
+	}
+
+	# JAP
+	vnr_jap_red_ribbon = {
+		available = {
+			original_tag = JAP
+		}
+		frame = 1
+		icon = "GFX_vnr_naval_medals_jap"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_morale_factor = 0.1
+		}
+		officer_xp = 100
+	}
+
+	vnr_jap_blue_ribbon = {
+		available = {
+			original_tag = JAP
+		}
+		frame = 2
+		icon = "GFX_vnr_naval_medals_jap"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			navy_org_factor = 0.05
+			navy_fuel_consumption_factor = -0.05
+		}
+		officer_xp = 100
+	}
+
+	# USA
+	vnr_usa_navy_cross = {
+		available = {
+			original_tag = USA
+		}
+		frame = 1
+		icon = "GFX_vnr_naval_medals_usa"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_damage_factor = 0.05
+			navy_org_factor = 0.05
+		}
+		officer_xp = 100
+	}
+
+	vnr_usa_navy_distinguished_service_medal = {
+		available = {
+			original_tag = USA
+		}
+		frame = 2
+		icon = "GFX_vnr_naval_medals_usa"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			navy_org_factor = 0.08
+			experience_gain_navy_unit_factor = 0.05
+		}
+		officer_xp = 100
+	}
+
+	vnr_usa_navy_and_marine_corps_medal = {
+		available = {
+			original_tag = USA
+		}
+		frame = 3
+		icon = "GFX_vnr_naval_medals_usa"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			navy_org_factor = 0.05
+			naval_defense_factor = 0.05
+		}
+		officer_xp = 100
+	}
+
+	# GER
+	vnr_ger_uboat_war_badge = {
+		available = {
+			original_tag = GER
+		}
+		frame = 1
+		icon = "GFX_vnr_naval_medals_ger"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			navy_visibility = -0.1
+		}
+		officer_xp = 100
+	}
+
+	vnr_ger_destroyer_war_badge = {
+		available = {
+			original_tag = GER
+		}
+		frame = 2
+		icon = "GFX_vnr_naval_medals_ger"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_detection = 0.08
+			naval_defense_factor = 0.05
+		}
+		officer_xp = 100
+	}
+
+	vnr_ger_high_seas_fleet_badge = {
+		available = {
+			original_tag = GER
+		}
+		frame = 3
+		icon = "GFX_vnr_naval_medals_ger"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_damage_factor = 0.05
+			navy_org_factor = 0.05
+		}
+		officer_xp = 100
+	}
+
+	# FRA
+	vnr_fra_military_medal = {
+		available = {
+			original_tag = FRA
+		}
+		frame = 1
+		icon = "GFX_vnr_naval_medals_fra"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_morale_factor = 0.10
+		}
+		officer_xp = 100
+	}
+
+	vnr_fra_maritime_merit = {
+		available = {
+			original_tag = FRA
+		}
+		frame = 2
+		icon = "GFX_vnr_naval_medals_fra"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			navy_fuel_consumption_factor = -0.1
+		}
+		officer_xp = 100
+	}
+
+	vnr_fra_maritime_lifesaving_medal = {
+		available = {
+			original_tag = FRA
+		}
+		frame = 3
+		icon = "GFX_vnr_naval_medals_fra"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_detection = 0.08
+			naval_morale_factor = 0.05
+		}
+		officer_xp = 100
+	}
+
+	# SOV
+	vnr_sov_order_of_ushakov = {
+		available = {
+			original_tag = SOV
+		}
+		frame = 1
+		icon = "GFX_vnr_naval_medals_sov"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_damage_factor = 0.05
+			navy_org_factor = 0.05
+		}
+		officer_xp = 100
+	}
+
+	vnr_sov_order_of_nakhimov = {
+		available = {
+			original_tag = SOV
+		}
+		frame = 2
+		icon = "GFX_vnr_naval_medals_sov"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_defense_factor = 0.075
+		}
+		officer_xp = 100
+	}
+
+	vnr_sov_medal_of_ushakov = {
+		available = {
+			original_tag = SOV
+		}
+		frame = 3
+		icon = "GFX_vnr_naval_medals_sov"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_morale_factor = 0.10
+		}
+		officer_xp = 100
+	}
+
+	vnr_sov_medal_of_nakhimov = {
+		available = {
+			original_tag = SOV
+		}
+		frame = 4
+		icon = "GFX_vnr_naval_medals_sov"
+		cost = @vnr_naval_medal_cost
+		ship_modifiers = {
+			naval_detection = 0.08
+			experience_gain_navy_unit_factor = 0.05
+		}
+		officer_xp = 100
+	}
+}

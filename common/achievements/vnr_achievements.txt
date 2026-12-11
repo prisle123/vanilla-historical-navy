@@ -7,7 +7,7 @@ unique_id = vnr_achievements
     happened = {
         custom_override_tooltip = {
             tooltip = 00_vnr_bathtub_war_tt
-            ROOT = { has_tech = wunderwaffe_modules }
+            has_tech = wunderwaffe_modules
         }
     }
 }
@@ -20,11 +20,9 @@ unique_id = vnr_achievements
     happened = {
         custom_override_tooltip = {
             tooltip = 00_vnr_outbuild_the_yankees_tt
-            ROOT = {
-                has_navy_size = { archetype = ship_hull_carrier size > 100 }
-                has_navy_size = { archetype = ship_hull_heavy size > 20 }
-                has_navy_size = { archetype = ship_hull_cruiser size > 70 }
-            }
+            has_navy_size = { archetype = ship_hull_carrier size > 100 }
+            has_navy_size = { archetype = ship_hull_heavy size > 20 }
+            has_navy_size = { archetype = ship_hull_cruiser size > 70 }
         }
     }
 }
@@ -36,7 +34,10 @@ unique_id = vnr_achievements
         game_rules_allow_achievements = yes
     }
     happened = {
-        has_navy_size = { unit = SH_battleship size > 0 }
+        custom_override_tooltip = {
+            tooltip = 00_vnr_the_yamato_tt
+            has_navy_size = { unit = SH_battleship size > 0 }
+        }
     }
 }
 
@@ -49,9 +50,7 @@ unique_id = vnr_achievements
     happened = {
         custom_override_tooltip = {
             tooltip = 00_vnr_topgun_tt
-            ROOT = {
-                has_tech = super_carriers
-            }
+            has_tech = super_carriers
         }
     }
 }
@@ -62,7 +61,8 @@ unique_id = vnr_achievements
         game_rules_allow_achievements = yes
     }
     happened = {
-        ROOT = {
+        custom_override_tooltip = {
+            tooltip = 00_vnr_seapower_theory_tt
             has_completed_track = capital_ships
             has_completed_track = carriers
             has_completed_track = screens
@@ -78,7 +78,8 @@ unique_id = vnr_achievements
         game_rules_allow_achievements = yes
     }
     happened = {
-        ROOT = {
+        custom_override_tooltip = {
+            tooltip = 00_vnr_john_fisher_adherent_tt
             has_navy_size = {
                 unit = battle_cruiser
                 size > 99
@@ -90,7 +91,7 @@ unique_id = vnr_achievements
 00_vnr_carrier_liaoning = {
     possible = {
         custom_override_tooltip = {
-            tooltip = 00_vnr_carrier_liaoning_tt
+            tooltip = vnr_achievement_vanilla_only_tt
             has_global_flag = vnr_enabled
         }
         difficulty > 1
@@ -98,7 +99,10 @@ unique_id = vnr_achievements
         tag = PRC
     }
     happened = {
-        has_navy_size = { type = carrier size > 0 }
+        custom_override_tooltip = {
+            tooltip = 00_vnr_carrier_liaoning_tt
+            has_navy_size = { type = carrier size > 0 }
+        }
     }
 }
 
@@ -108,7 +112,8 @@ unique_id = vnr_achievements
         game_rules_allow_achievements = yes
     }
     happened = {
-        ROOT = {
+        custom_override_tooltip = {
+            tooltip = 00_vnr_i_love_destroyers_tt
             has_navy_size = { unit = destroyer size > 499 }
         }
     }
@@ -122,10 +127,8 @@ unique_id = vnr_achievements
     happened = {
         custom_override_tooltip = {
             tooltip = 00_vnr_nelson_reborn_tt
-            ROOT = {
-                any_navy_leader = {
-                    skill > 6
-                }
+            any_navy_leader = {
+                skill > 6
             }
         }
     }
@@ -137,7 +140,8 @@ unique_id = vnr_achievements
         game_rules_allow_achievements = yes
     }
     happened = {
-        ROOT = {
+        custom_override_tooltip = {
+            tooltip = 00_vnr_fortunate_son_tt
             has_tech = helipad
         }
     }
@@ -150,7 +154,8 @@ unique_id = vnr_achievements
         tag = GRE
     }
     happened = {
-        ROOT = {
+        custom_override_tooltip = {
+            tooltip = 00_vnr_super_odyssey_tt
             OR = {
                 has_tech = nuclear_engine_research
                 has_tech = sub_nuclear_engine
@@ -165,7 +170,8 @@ unique_id = vnr_achievements
         game_rules_allow_achievements = yes
     }
     happened = {
-        ROOT = {
+        custom_override_tooltip = {
+            tooltip = 00_vnr_full_metal_jacket_tt
             has_tech = harvey_steel
             has_tech = krupp_steel
             has_tech = krupp_cemented_steel
@@ -182,12 +188,15 @@ unique_id = vnr_achievements
         tag = GER
     }
     happened = {
-        has_war_with = USA
-        has_naval_control = 170
-        has_naval_control = 54
-        has_naval_control = 55
-		has_naval_control = 57
-		has_naval_control = 50
+        custom_override_tooltip = {
+            tooltip = 00_vnr_the_man_in_the_high_castle_tt
+            has_war_with = USA
+            has_naval_control = 170
+            has_naval_control = 54
+            has_naval_control = 55
+		    has_naval_control = 57
+		    has_naval_control = 50
+        }
     }
 }
 
@@ -202,7 +211,8 @@ unique_id = vnr_achievements
         has_dlc = "By Blood Alone"
     }
     happened = {
-        ROOT = {
+        custom_override_tooltip = {
+            tooltip = 00_vnr_sukhoi_super_maneuver_tt
             has_equipment = {
                 cv_small_plane_airframe_4 > 0
             }

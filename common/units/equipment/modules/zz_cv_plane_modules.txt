@@ -6,7 +6,7 @@ equipment_modules = {
 		add_equipment_type = { naval_bomber maritime_patrol_plane }
 
 		add_stats = {
-			build_cost_ic = 2
+			build_cost_ic = 1
 		}
 		xp_cost = 2
 		allow_mission_type = {
@@ -20,9 +20,10 @@ equipment_modules = {
 				port_strike
 			}
 			add_stats = {
-				air_agility = -18
-				weight = 5
+				air_agility = -19
+				weight = 6
 				naval_strike_attack = 12
+				night_penalty = -0.1
 			}
 			add_average_stats = {
 				naval_strike_targetting = 4
@@ -39,7 +40,7 @@ equipment_modules = {
 		add_equipment_type = { naval_bomber maritime_patrol_plane }
 
 		add_stats = {
-			build_cost_ic = 2
+			build_cost_ic = 1.5
 		}
 		xp_cost = 2
 		allow_mission_type = {
@@ -53,9 +54,10 @@ equipment_modules = {
 				port_strike
 			}
 			add_stats = {
-				air_agility = -20
-				weight = 8
+				air_agility = -21
+				weight = 9
 				naval_strike_attack = 17
+				night_penalty = -0.1
 			}
 			add_average_stats = {
 				naval_strike_targetting = 6
@@ -86,9 +88,10 @@ equipment_modules = {
 				port_strike
 			}
 			add_stats = {
-				air_agility = -22
-				weight = 11
+				air_agility = -23
+				weight = 12
 				naval_strike_attack = 22
+				night_penalty = -0.1
 			}
 			add_average_stats = {
 				naval_strike_targetting = 8
@@ -130,12 +133,12 @@ equipment_modules = {
 				port_strike
 			}
 			add_stats = {
-				air_agility = -10
+				air_agility = -11
 				weight = 6
-				naval_strike_attack = 6
+				naval_strike_attack = 5
 			}
 			add_average_stats = {
-				naval_strike_targetting = 6
+				naval_strike_targetting = 5
 			}
 		}
 		dismantle_cost_ic = 0.5
