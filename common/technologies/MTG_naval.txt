@@ -3823,7 +3823,7 @@ technologies = {
 			custom_effect_tooltip = cv_tech_9_tt
 		}
 		dependencies = {
-			iw_small_airframe
+			iw_small_airframe = 1
 		}
 		enable_equipment_modules = {
 			ship_deck_space_open
@@ -4320,7 +4320,6 @@ technologies = {
 		xp_boost_cost = 50
 		xp_research_bonus = 1
 
-		ship_hull_carrier_design_cost_factor = -0.2
 		experience_gain_carrier_training_factor = 0.1
 		experience_gain_carrier_combat_factor = 0.1
 		sortie_efficiency = 0.2

@@ -689,7 +689,7 @@ equipment_modules = {
 		add_stats = {
 			hg_attack = 0.5
 			lg_attack = 1.5
-			build_cost_ic = 180
+			build_cost_ic = 175
 			surface_visibility = 0.3
 			max_strength = 12
 		}
@@ -716,7 +716,7 @@ equipment_modules = {
 		add_stats = {
 			hg_attack = 0.8
 			lg_attack = 2.5
-			build_cost_ic = 270
+			build_cost_ic = 225
 			surface_visibility = 0.4
 			max_strength = 14
 		}
@@ -743,7 +743,7 @@ equipment_modules = {
 		add_stats = {
 			hg_attack = 1.1
 			lg_attack = 3.5
-			build_cost_ic = 360
+			build_cost_ic = 285
 			surface_visibility = 0.5
 			max_strength = 16.5
 		}
@@ -770,7 +770,7 @@ equipment_modules = {
 		add_stats = {
 			hg_attack = 1.5
 			lg_attack = 4.5
-			build_cost_ic = 450
+			build_cost_ic = 340
 			surface_visibility = 0.6
 			max_strength = 18.5
 		}
@@ -1161,7 +1161,7 @@ equipment_modules = {
 
 		add_stats = {	
 			lg_attack = 2
-			build_cost_ic = 112.5
+			build_cost_ic = 115
 			max_strength = 8.5
 			surface_visibility = 0.25
 		}
@@ -1186,7 +1186,7 @@ equipment_modules = {
 
 		add_stats = {	
 			lg_attack = 3
-			build_cost_ic = 180
+			build_cost_ic = 170
 			max_strength = 11.5
 			reliability = -0.01
 			surface_visibility = 0.35
@@ -1212,7 +1212,7 @@ equipment_modules = {
 		
 		add_stats = {
 			lg_attack = 4
-			build_cost_ic = 247.5
+			build_cost_ic = 225
 			max_strength = 15
 			reliability = -0.02
 			surface_visibility = 0.45
@@ -1237,7 +1237,7 @@ equipment_modules = {
 		parent = ship_light_medium_battery_3_single
 		add_stats = {
 			lg_attack = 5
-			build_cost_ic = 315
+			build_cost_ic = 285
 			max_strength = 18
 			reliability = -0.03
 			surface_visibility = 0.55

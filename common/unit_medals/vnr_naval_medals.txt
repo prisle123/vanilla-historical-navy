@@ -11,7 +11,7 @@ unit_medals = {
 		icon = "GFX_vnr_naval_medals_eng"
 		cost = @vnr_naval_medal_cost
 		ship_modifiers = {
-			naval_detection = 0.10
+			navy_org_factor = 0.05
 		}
 		officer_xp = 100
 	}
@@ -37,7 +37,7 @@ unit_medals = {
 		icon = "GFX_vnr_naval_medals_eng"
 		cost = @vnr_naval_medal_cost
 		ship_modifiers = {
-			naval_defense_factor = 0.05
+			navy_fuel_consumption_factor = -0.1
 		}
 		officer_xp = 100
 	}
@@ -64,7 +64,7 @@ unit_medals = {
 		icon = "GFX_vnr_naval_medals_jap"
 		cost = @vnr_naval_medal_cost
 		ship_modifiers = {
-			navy_org_factor = 0.05
+			navy_org_factor = 0.03
 			navy_fuel_consumption_factor = -0.05
 		}
 		officer_xp = 100
@@ -79,7 +79,6 @@ unit_medals = {
 		icon = "GFX_vnr_naval_medals_usa"
 		cost = @vnr_naval_medal_cost
 		ship_modifiers = {
-			naval_damage_factor = 0.05
 			navy_org_factor = 0.05
 		}
 		officer_xp = 100
@@ -93,7 +92,7 @@ unit_medals = {
 		icon = "GFX_vnr_naval_medals_usa"
 		cost = @vnr_naval_medal_cost
 		ship_modifiers = {
-			navy_org_factor = 0.08
+			navy_org_factor = 0.03
 			experience_gain_navy_unit_factor = 0.05
 		}
 		officer_xp = 100
@@ -107,8 +106,8 @@ unit_medals = {
 		icon = "GFX_vnr_naval_medals_usa"
 		cost = @vnr_naval_medal_cost
 		ship_modifiers = {
-			navy_org_factor = 0.05
-			naval_defense_factor = 0.05
+			navy_org_factor = 0.03
+			naval_damage_factor = 0.05
 		}
 		officer_xp = 100
 	}
@@ -135,8 +134,7 @@ unit_medals = {
 		icon = "GFX_vnr_naval_medals_ger"
 		cost = @vnr_naval_medal_cost
 		ship_modifiers = {
-			naval_detection = 0.08
-			naval_defense_factor = 0.05
+			naval_detection = 0.1
 		}
 		officer_xp = 100
 	}
@@ -190,7 +188,7 @@ unit_medals = {
 		icon = "GFX_vnr_naval_medals_fra"
 		cost = @vnr_naval_medal_cost
 		ship_modifiers = {
-			naval_detection = 0.08
+			naval_detection = 0.05
 			naval_morale_factor = 0.05
 		}
 		officer_xp = 100
@@ -219,7 +217,8 @@ unit_medals = {
 		icon = "GFX_vnr_naval_medals_sov"
 		cost = @vnr_naval_medal_cost
 		ship_modifiers = {
-			naval_defense_factor = 0.075
+			navy_org_factor = 0.03
+			naval_morale_factor = 0.05
 		}
 		officer_xp = 100
 	}
