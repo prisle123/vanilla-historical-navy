@@ -1,4 +1,4 @@
-version="v3.6 - The Longest Day"
+version="v3.7 - Wing of Incheon"
 tags={
 	"Military"
 	"Graphics"
